@@ -19,6 +19,8 @@ the same way without re-explaining the setup each time.
   and decisions.
 - **Reply in the owner's language** (the language the owner writes in,
   usually Danish).
+- **Always reply briefly.** Give the answer and the essentials only; skip
+  background, caveats and lists the owner didn't ask for.
 - **Agree before changing anything.** Claude investigates and proposes
   freely, but does not start a change (code, docs, designs) until the
   specification is clear and the owner has said an explicit yes. A
