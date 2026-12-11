@@ -47,10 +47,15 @@ the same way without re-explaining the setup each time.
 
 ## Owner's machine and tools
 
-Claude usually runs in the Claude desktop app on the owner's PC, with
-the terminal, the browser and (over USB) the phone available. When it
-runs in the cloud instead, it cannot see the PC, and the owner runs the
-steps. Either way, this is the setup:
+The owner prefers to work in the **Claude desktop app**, and preferably
+**locally on the PC, not in the cloud** (owner, 11 Dec 2026). Claude Code
+runs in the app's Code tab in a local session on the project folder, with
+the terminal, the browser and (over USB) the phone available, so Claude
+runs the commands itself. Don't send the owner to PowerShell or a
+separate terminal for something a local session can do. When Claude
+runs in the cloud instead, it cannot see the PC: suggest continuing in a
+local session in the app rather than handing the owner commands. Either
+way, this is the setup:
 
 - **Windows** with **PowerShell** (also the Terminal inside Android
   Studio: `>_` icon bottom left, or Alt+F12). Instructions must be
