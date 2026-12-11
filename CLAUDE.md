@@ -128,6 +128,24 @@ Each kind of work has one home:
 - **Package manager:** npm (not yarn/pnpm), for consistency across
   projects.
 
+### Approved libraries and tools
+
+Approved by the owner (Helbred, 11 Dec 2026) and usable in any project
+from this template without asking again:
+
+- **`expo-router`:** navigation between screens in the mobile app.
+- **`expo-secure-store`:** stores login tokens encrypted on the phone.
+- **`expo-web-browser`:** opens a provider's login page (e.g. connecting
+  an external account).
+- **`react-native-svg`:** drawing in the mobile app (needed by chart
+  libraries).
+- **`mssql`:** backend connection to Azure SQL (managed identity).
+- **`@azure/communication-email`:** sends e-mail through Azure
+  Communication Services. The Azure resource itself still needs the
+  owner's yes before it is created.
+- **Bicep:** Azure resources described as code. Deploying it still
+  needs the owner's yes.
+
 ## Folder structure
 
 ```
