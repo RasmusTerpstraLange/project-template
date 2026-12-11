@@ -74,8 +74,8 @@ way, this is the setup:
   folder), and in PowerShell need `--%` before package names with
   semicolons.
 - The Desktop and Documents folders are synced by **OneDrive**. Clone
-  projects into the user folder (`cd $HOME`, i.e. `C:\Users\<name>\<repo>`),
-  not into OneDrive folders.
+  projects into the `code` folder in the user folder
+  (`C:\Users\<name>\code\<repo>`), not into OneDrive folders.
 - Installing an app build: use `adb install -r` (keeps the app's data).
   **Never** tell the owner to uninstall an app to fix an install error –
   that deletes data stored on the phone. A common mistake is typing
