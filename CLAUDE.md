@@ -44,6 +44,15 @@ the same way without re-explaining the setup each time.
   the simpler alternatives and any cost, then waits for a clear yes.
   Several can be approved in one go. A newer version of something
   already used is not a new technology.
+- **Technology is consistent across the owner's projects.** For a task
+  another project already solves (maps, location, local storage,
+  background recording, auth, builds), use the same technology and reuse
+  its code. A new technology may replace an old one only for a real
+  technical reason, and then it is replaced everywhere it is used, not
+  just in the new project (plan that with the owner). Needing a key,
+  an account or a manual setup step is not a reason to choose a
+  different technology: ask the owner for the key or step instead
+  (owner, 3 Dec 2026).
 
 ## Owner's machine and tools
 
