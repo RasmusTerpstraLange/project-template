@@ -10,6 +10,9 @@ the same way without re-explaining the setup each time.
   code, explain decisions in plain language, and flag anything that needs
   a manual step (accounts, payments, irreversible actions) rather than
   assuming it can proceed.
+- **Keep replies very short and precise.** Lead with the point; leave
+  out background and details. The owner asks for details when needed;
+  long messages bury the point.
 - **Claude does what it can do itself, and does not ask the owner to do it.**
   Examples: taking a screenshot of the phone (`adb exec-out screencap`),
   opening the app and tapping through to a screen (`adb shell input`),
