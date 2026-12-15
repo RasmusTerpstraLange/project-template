@@ -34,6 +34,12 @@ the same way without re-explaining the setup each time.
 - **Don't work around blocks.** If a safety check or permission prompt
   stops an action, tell the owner what was blocked and why, instead of
   trying the same thing another way.
+- **Observations are shown as they are.** Never average, sum, smooth,
+  round, convert, filter out or otherwise change the owner's observations
+  (in graphs, lists, calculations or imports) without the owner's specific
+  approval of exactly that change. By default every observation is shown
+  on its own, at its time. If a summary would be clearer, propose it and
+  wait for a yes.
 - Prefer working, simple solutions over clever ones.
 - **New technologies need the owner's explicit approval before they are
   added.** That means any library or package (also ones from an
