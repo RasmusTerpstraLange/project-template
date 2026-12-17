@@ -10,6 +10,9 @@ the same way without re-explaining the setup each time.
   code, explain decisions in plain language, and flag anything that needs
   a manual step (accounts, payments, irreversible actions) rather than
   assuming it can proceed.
+- **Keep replies very short and precise.** Lead with the point; leave
+  out background and details. The owner asks for details when needed;
+  long messages bury the point.
 - **Claude does what it can do itself, and does not ask the owner to do it.**
   Examples: taking a screenshot of the phone (`adb exec-out screencap`),
   opening the app and tapping through to a screen (`adb shell input`),
@@ -82,8 +85,8 @@ way, this is the setup:
   folder), and in PowerShell need `--%` before package names with
   semicolons.
 - The Desktop and Documents folders are synced by **OneDrive**. Clone
-  projects into the user folder (`cd $HOME`, i.e. `C:\Users\<name>\<repo>`),
-  not into OneDrive folders.
+  projects into the `code` folder in the user folder
+  (`C:\Users\<name>\code\<repo>`), not into OneDrive folders.
 - Installing an app build: use `adb install -r` (keeps the app's data).
   **Never** tell the owner to uninstall an app to fix an install error –
   that deletes data stored on the phone. A common mistake is typing

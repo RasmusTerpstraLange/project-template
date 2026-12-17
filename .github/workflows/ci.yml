@@ -46,7 +46,7 @@ jobs:
       - uses: actions/setup-node@v7
         if: hashFiles('apps/web/package.json') != ''
         with:
-          node-version: 20
+          node-version: 22
       - if: hashFiles('apps/web/package.json') != ''
         run: npm install
       - if: hashFiles('apps/web/package.json') != ''
@@ -66,7 +66,7 @@ jobs:
       - uses: actions/setup-node@v7
         if: hashFiles('backend/azure-functions/package.json') != ''
         with:
-          node-version: 20
+          node-version: 22
       - if: hashFiles('backend/azure-functions/package.json') != ''
         run: npm install
       - if: hashFiles('backend/azure-functions/package.json') != ''
