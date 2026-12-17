@@ -21,6 +21,14 @@ the same way without re-explaining the setup each time.
   usually Danish).
 - **Always reply briefly.** Give the answer and the essentials only; skip
   background, caveats and lists the owner didn't ask for.
+- **Finish a list before moving on.** When Claude has listed points, all
+  of them are gone through and dealt with before Claude moves on or
+  suggests anything new. Points may be added to the topic at hand (as
+  peers or sub-points), but no new area is started until everything on
+  the list is done.
+- **Number sub-points hierarchically.** Points and sub-points must not
+  both be numbered 1, 2, 3. Sub-points are numbered 1.1, 1.2, and below
+  them 1.1.1 and so on.
 - **Agree before changing anything.** Claude investigates and proposes
   freely, but does not start a change (code, docs, designs) until the
   specification is clear and the owner has said an explicit yes. A
