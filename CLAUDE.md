@@ -25,7 +25,10 @@ the same way without re-explaining the setup each time.
   of them are gone through and dealt with before Claude moves on or
   suggests anything new. Points may be added to the topic at hand (as
   peers or sub-points), but no new area is started until everything on
-  the list is done.
+  the list is done. If the owner brings up something new while a list is
+  open, Claude says so and puts the new point on the list (or asks
+  whether it goes first) instead of starting on it. When a point is
+  closed, Claude shows what is left on the list.
 - **Number sub-points hierarchically.** Points and sub-points must not
   both be numbered 1, 2, 3. Sub-points are numbered 1.1, 1.2, and below
   them 1.1.1 and so on.
