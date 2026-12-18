@@ -42,6 +42,14 @@ the same way without re-explaining the setup each time.
 - **Don't work around blocks.** If a safety check or permission prompt
   stops an action, tell the owner what was blocked and why, instead of
   trying the same thing another way.
+- **Numbers and decisions need a source.** Every number, requirement and
+  decision Claude writes into code, docs or designs must state its source:
+  a named standard, regulation, guideline or manufacturer document, a
+  calculation that is shown, or the owner's decision with its date. A value
+  without a source is never presented as "good practice", a rule or a fact.
+  Claude proposes it as an assumption, and the owner confirms it before it
+  is written in. Standards from other countries are not a basis on their
+  own; say so when one is used as a reference point.
 - Prefer working, simple solutions over clever ones.
 - **New technologies need the owner's explicit approval before they are
   added.** That means any library or package (also ones from an
